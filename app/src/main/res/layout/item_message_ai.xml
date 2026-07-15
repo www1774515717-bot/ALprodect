@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI 消息气泡（左侧） -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="start"
+    android:paddingStart="16dp"
+    android:paddingEnd="64dp"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp">
+
+    <!-- DeepSeek 头像 -->
+    <TextView
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:text="DS"
+        android:textSize="11sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:background="@drawable/avatar_deepseek"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="2dp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_message"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bubble_ai"
+            android:textColor="#E8F4FF"
+            android:textSize="15sp"
+            android:lineSpacingMultiplier="1.4"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp" />
+
+        <!-- 流式输出时的光标动画点 -->
+        <TextView
+            android:id="@+id/tv_cursor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="●"
+            android:textSize="10sp"
+            android:textColor="#7BBFFF"
+            android:layout_marginTop="2dp"
+            android:layout_marginStart="4dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</LinearLayout>

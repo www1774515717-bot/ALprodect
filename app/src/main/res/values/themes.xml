@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色毛玻璃主题 — 匹配极光背景 -->
+    <style name="Theme.MyApplication" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#0C1830</item>
+        <item name="colorPrimaryDark">#060E18</item>
+        <item name="colorAccent">#42A5F5</item>
+        <item name="android:statusBarColor">#060E18</item>
+        <item name="android:navigationBarColor">#060E18</item>
+        <item name="android:windowBackground">@drawable/bg_aurora</item>
+    </style>
+</resources>

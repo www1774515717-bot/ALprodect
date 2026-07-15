@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 手机体检 — 玻璃琥珀特殊卡片 -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#20FF8F00">
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="#2E2418"
+                        android:centerColor="#201C10"
+                        android:endColor="#141210"
+                        android:angle="135" />
+                    <corners android:radius="18dp" />
+                    <stroke android:width="1.2dp" android:color="#30FF8F00" />
+                </shape>
+            </item>
+            <item android:left="6dp" android:top="2dp" android:right="70dp" android:bottom="40dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="#12FFFFFF"
+                        android:endColor="#00FFFFFF"
+                        android:angle="135" />
+                    <corners android:radius="14dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</ripple>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 蓝牙卡片 - 启动中 亮蓝光效 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#0288D1"
+                android:endColor="#03A9F4"
+                android:angle="135" />
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+    <item android:left="2dp" android:top="2dp" android:right="2dp" android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#01579B"
+                android:centerColor="#0288D1"
+                android:endColor="#01437A"
+                android:angle="135" />
+            <corners android:radius="26dp" />
+            <stroke android:width="1.5dp" android:color="#6600DDFF" />
+        </shape>
+    </item>
+</layer-list>

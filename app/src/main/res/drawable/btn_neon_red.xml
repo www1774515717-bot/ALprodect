@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 霓虹红按钮 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#5C1212"
+                android:endColor="#3D0808"
+                android:angle="135" />
+            <corners android:radius="20dp" />
+            <stroke android:width="1dp" android:color="#44FF3333" />
+        </shape>
+    </item>
+    <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#B71C1C"
+                android:centerColor="#D32F2F"
+                android:endColor="#8E0000"
+                android:angle="135" />
+            <corners android:radius="19dp" />
+        </shape>
+    </item>
+</layer-list>

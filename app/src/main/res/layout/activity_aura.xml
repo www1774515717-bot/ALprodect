@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_main"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btn_back"
+        android:layout_width="70dp"
+        android:layout_height="42dp"
+        android:background="@drawable/btn_small"
+        android:text="返回"
+        android:textColor="#FFFFFF"
+        android:stateListAnimator="@null" />
+
+    <TextView
+        android:id="@+id/tv_aura_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="灵魂色卡"
+        android:textColor="#FFFFFF"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_aura_code"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="按住屏幕，拖动手指"
+        android:textColor="#A8EFFF"
+        android:textSize="14sp" />
+
+    <com.example.myapplication.AuraView
+        android:id="@+id/aura_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="18dp"
+        android:layout_weight="1"
+        android:background="@drawable/card_info" />
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 蓝牙正在关闭 — 毛玻璃琥珀风格 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#2A2820"
+                android:centerColor="#1E2018"
+                android:endColor="#0E1818"
+                android:angle="135" />
+            <corners android:radius="20dp" />
+            <stroke android:width="1dp" android:color="#30FF8F00" />
+        </shape>
+    </item>
+    <item android:left="4dp" android:top="2dp" android:right="60dp" android:bottom="36dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#08FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:angle="135" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</layer-list>

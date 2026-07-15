@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="accessibility_desc">用于监听音量键长按事件，实现快捷拍照功能</string>
+</resources>

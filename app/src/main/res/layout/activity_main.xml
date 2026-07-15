@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 智能工具箱 — 高级毛玻璃 Dashboard (支持卡片拖拽排序) -->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_aurora"
+    android:fillViewport="true"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingTop="48dp"
+        android:paddingBottom="40dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <!-- ==================== 顶部 Header ==================== -->
+        <FrameLayout
+            android:id="@+id/header_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <!-- 标题区光晕 -->
+            <View
+                android:layout_width="260dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center"
+                android:background="@drawable/header_glass" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="智能工具箱"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="#E0FFFFFF"
+                    android:letterSpacing="0.08"
+                    android:shadowColor="#0060A0"
+                    android:shadowDx="0"
+                    android:shadowDy="0"
+                    android:shadowRadius="16" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="S M A R T   T O O L B O X"
+                    android:textSize="9sp"
+                    android:textColor="#4080A0"
+                    android:layout_marginTop="4dp"
+                    android:letterSpacing="0.3" />
+
+                <!-- 拖拽提示 -->
+                <TextView
+                    android:id="@+id/tv_drag_hint"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="长按卡片可拖拽排序"
+                    android:textSize="9sp"
+                    android:textColor="#3080A0"
+                    android:layout_marginTop="4dp"
+                    android:alpha="0" />
+
+                <!-- 毛玻璃分隔线 -->
+                <View
+                    android:layout_width="140dp"
+                    android:layout_height="1.5dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/divider_glass" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- ==================== 蓝牙状态卡片 ==================== -->
+        <FrameLayout
+            android:id="@+id/status_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_bt_off_glass"
+            android:elevation="8dp"
+            android:layout_marginBottom="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="22dp">
+
+                <!-- 图标圆环 -->
+                <FrameLayout
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:layout_marginBottom="12dp">
+
+                    <View
+                        android:id="@+id/icon_bg_ring"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/circle_icon_glass" />
+
+                    <ImageView
+                        android:id="@+id/iv_bluetooth_icon"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:src="@drawable/ic_bluetooth"
+                        android:contentDescription="蓝牙图标"
+                        android:layout_gravity="center" />
+                </FrameLayout>
+
+                <TextView
+                    android:id="@+id/tv_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="读取中…"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:shadowColor="#004080"
+                    android:shadowDx="0"
+                    android:shadowDy="0"
+                    android:shadowRadius="10"
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/tv_status_badge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="BLUETOOTH"
+                    android:textSize="9sp"
+                    android:textColor="#B0FFFFFF"
+                    android:background="@drawable/badge_glass"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:paddingTop="3dp"
+                    android:paddingBottom="3dp"
+                    android:letterSpacing="0.15"
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/tv_status_desc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="11sp"
+                    android:textColor="#70A0C0"
+                    android:gravity="center" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- ==================== 状态图例 ==================== -->
+        <LinearLayout
+            android:id="@+id/info_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:background="@drawable/legend_glass"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:layout_marginBottom="8dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="horizontal">
+                <View android:layout_width="7dp" android:layout_height="7dp"
+                    android:background="@drawable/dot_blue" android:layout_marginEnd="4dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="已开启" android:textSize="10sp" android:textColor="#6080A0" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="horizontal">
+                <View android:layout_width="7dp" android:layout_height="7dp"
+                    android:background="@drawable/dot_gray" android:layout_marginEnd="4dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="已关闭" android:textSize="10sp" android:textColor="#6080A0" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="horizontal">
+                <View android:layout_width="7dp" android:layout_height="7dp"
+                    android:background="@drawable/dot_cyan" android:layout_marginEnd="4dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="启动中" android:textSize="10sp" android:textColor="#6080A0" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="horizontal">
+                <View android:layout_width="7dp" android:layout_height="7dp"
+                    android:background="@drawable/dot_lightgray" android:layout_marginEnd="4dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="关闭中" android:textSize="10sp" android:textColor="#6080A0" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ==================== 功能菜单区 — RecyclerView (支持拖拽排序) ==================== -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_cards"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:overScrollMode="never"
+            android:nestedScrollingEnabled="false" />
+
+        <!-- 底部提示 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="长按卡片拖拽排序 | 悬浮框退出 App 后仍可监听"
+            android:textSize="10sp"
+            android:textColor="#305068"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:letterSpacing="0.06" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

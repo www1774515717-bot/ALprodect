@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 图标背景圆环 - 霓虹光效 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:startColor="#2200BFFF"
+                android:endColor="#08002844"
+                android:angle="135" />
+            <stroke android:width="2dp" android:color="#5500DDFF" />
+        </shape>
+    </item>
+</layer-list>

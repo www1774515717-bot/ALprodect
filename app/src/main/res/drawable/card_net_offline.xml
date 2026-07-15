@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 网络卡片 - 断网灰 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:startColor="#37474F"
+        android:endColor="#607D8B"
+        android:angle="135" />
+    <corners android:radius="24dp" />
+</shape>

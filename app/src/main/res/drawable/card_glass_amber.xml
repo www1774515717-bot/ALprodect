@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 毛玻璃琥珀卡片 — 重点功能 -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#18FF8F00">
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="#2A2820"
+                        android:centerColor="#1E2018"
+                        android:endColor="#0E1818"
+                        android:angle="135" />
+                    <corners android:radius="16dp" />
+                    <stroke android:width="0.8dp" android:color="#18FF8F00" />
+                </shape>
+            </item>
+            <item android:left="0.5dp" android:top="0.5dp" android:right="0.5dp" android:bottom="22dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="#107040"
+                        android:endColor="#00107040"
+                        android:angle="270" />
+                    <corners android:radius="15.5dp" />
+                </shape>
+            </item>
+            <item android:left="6dp" android:top="1dp" android:right="50dp" android:bottom="28dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="#10FFFFFF"
+                        android:endColor="#00FFFFFF"
+                        android:angle="135" />
+                    <corners android:radius="10dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</ripple>

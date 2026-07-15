@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 毛玻璃青卡片 — 智能助手 -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#1800BCD4">
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="#1A3840"
+                        android:centerColor="#142838"
+                        android:endColor="#0E1828"
+                        android:angle="135" />
+                    <corners android:radius="16dp" />
+                    <stroke android:width="0.8dp" android:color="#1800BCD4" />
+                </shape>
+            </item>
+            <item android:left="0.5dp" android:top="0.5dp" android:right="0.5dp" android:bottom="22dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="#108090"
+                        android:endColor="#00108090"
+                        android:angle="270" />
+                    <corners android:radius="15.5dp" />
+                </shape>
+            </item>
+            <item android:left="6dp" android:top="1dp" android:right="50dp" android:bottom="28dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="#10FFFFFF"
+                        android:endColor="#00FFFFFF"
+                        android:angle="135" />
+                    <corners android:radius="10dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</ripple>
