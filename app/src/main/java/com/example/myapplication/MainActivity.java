@@ -32,7 +32,7 @@ import java.util.Arrays;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
-
+//第二版发送
 public class MainActivity extends AppCompatActivity
         implements BluetoothStateReceiver.BluetoothStateListener {
 
@@ -45,13 +45,14 @@ public class MainActivity extends AppCompatActivity
     private View iconBgRing;
     private RecyclerView rvCards;
     private CardAdapter cardAdapter;
+    //这个第二版测试的东西
     private ItemTouchHelper itemTouchHelper;
 
     // ---- 蓝牙 ----
     private BluetoothStateReceiver bluetoothReceiver;
     private int currentCardRes = -1;
 
-    // ---- 悬浮窗权限 ----
+
     private final ActivityResultLauncher<Intent> overlayPermLauncher =
             registerForActivityResult(new ActivityResultContracts.StartActivityForResult(),
                     result -> {
