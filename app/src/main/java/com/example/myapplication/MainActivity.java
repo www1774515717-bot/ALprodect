@@ -32,6 +32,7 @@ import java.util.Arrays;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+//第三版测试发送
 //第二版发送
 public class MainActivity extends AppCompatActivity
         implements BluetoothStateReceiver.BluetoothStateListener {
@@ -51,8 +52,6 @@ public class MainActivity extends AppCompatActivity
     // ---- 蓝牙 ----
     private BluetoothStateReceiver bluetoothReceiver;
     private int currentCardRes = -1;
-
-
     private final ActivityResultLauncher<Intent> overlayPermLauncher =
             registerForActivityResult(new ActivityResultContracts.StartActivityForResult(),
                     result -> {
